@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Motoristas</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body class="dashboard-body">
+
+<!-- MENU SUPERIOR -->
+<header class="top-nav">
+    <div class="logo-top">
+        <img src="./img/Img-login.png" class="logo-img">
+    </div>
+
+    <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="notas-galpao.html">No Galpão</a>
+        <a href="notas-rota.html">Em Rota</a>
+        <a href="notas-entregues.html">Entregues</a>
+        <a href="cadastro-nota.html">Cadastrar Nota</a>
+        <a href="motoristas.html" class="active">Motoristas</a>
+        <a href="pagamentos.html">Pagamentos</a>
+    </nav>
+</header>
+
+<main class="page-content">
+
+    <div class="topbar">
+        <h1>Motoristas</h1>
+        <div class="breadcrumb">Sistema Administrativo</div>
+    </div>
+
+    <div class="motoristas-grid">
+
+        <!-- FORM LADO ESQUERDO -->
+        <div class="form-container">
+            <h2>Cadastro</h2>
+
+            <form id="formMotorista">
+
+                <div class="input-group">
+                    <label>Nome do Motorista</label>
+                    <input type="text" id="nomeMotorista" placeholder="Digite o nome" required>
+                </div>
+
+                <div class="input-group">
+                    <label>Placa do Veículo</label>
+                    <input type="text" id="placa" placeholder="ABC-1234" required>
+                </div>
+
+                <div class="input-group">
+                    <label>Tipo de Veículo</label>
+                    <select id="tipoVeiculo" required>
+                        <option value="">Selecione</option>
+                        <option value="Truck">Truck</option>
+                        <option value="Carreta">Carreta</option>
+                        <option value="VUC">VUC</option>
+                        <option value="Bitrem">Bitrem</option>
+                        <option value="Fiorino">Fiorino</option>
+                        <option value="Toco">Toco</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn-primary">
+                    Cadastrar
+                </button>
+
+            </form>
+        </div>
+
+        <!-- LISTA LADO DIREITO -->
+        <div class="lista-container">
+
+            <div class="lista-header">
+                <h2>Motoristas Cadastrados</h2>
+                <input type="text" id="buscarMotorista" placeholder="🔎 Buscar">
+            </div>
+
+            <div id="listaMotoristas" class="lista-motoristas"></div>
+
+        </div>
+
+    </div>
+
+</main>
+
+
+<script src="./js/script.js"></script>
+</body>
+</html>

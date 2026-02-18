@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Pagamentos</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body class="dashboard-body">
+
+<div class="layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <h2 class="logo">Financeiro</h2>
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="motoristas.html">Motoristas</a>
+            <a href="pagamentos.html" class="active">Pagamentos</a>
+        </nav>
+    </aside>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main class="main-content">
+
+        <!-- TOPO -->
+        <div class="topbar">
+            <h1>Controle de Pagamentos</h1>
+        </div>
+
+        <!-- LINHA SUPERIOR (FORM + TOTAIS) -->
+        <div class="linha-superior">
+
+            <!-- FORMULÁRIO -->
+            <div class="pagamento-form-card">
+                <h3>Novo Pagamento</h3>
+
+                <form id="formPagamento">
+
+                    <div class="input-group">
+                        <label>Nome do Motorista</label>
+                        <input type="text" id="nomeMotoristaPagamento" required>
+                    </div>
+
+                    <div class="input-row">
+                        <input type="number" id="frete" placeholder="Frete">
+                        <input type="number" id="descarga" placeholder="Descarga">
+                    </div>
+
+                    <div class="input-row">
+                        <input type="number" id="reentrega" placeholder="Reentrega">
+                        <input type="number" id="diaria" placeholder="Diária">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Número do CT-e</label>
+                        <input type="text" id="numeroCte" required>
+                    </div>
+
+                    <button type="submit" class="btn-primary">
+                        Salvar Pagamento
+                    </button>
+
+                </form>
+            </div>
+
+            <!-- TOTAIS COMPACTOS -->
+            <div class="resumo-linha">
+
+                <div class="mini-card pendente">
+                    <span>Total Pendente</span>
+                    <strong id="totalPendente">R$ 0,00</strong>
+                </div>
+
+                <div class="mini-card pago">
+                    <span>Total Pago</span>
+                    <strong id="totalPago">R$ 0,00</strong>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- BARRA DE FILTROS -->
+        <div class="barra-filtros">
+
+            <input type="text" id="buscarCte" placeholder="🔎 Buscar CT-e">
+
+            <select id="filtroMes">
+                <option value="">Todos os Meses</option>
+                <option value="1">Janeiro</option>
+                <option value="2">Fevereiro</option>
+                <option value="3">Março</option>
+                <option value="4">Abril</option>
+                <option value="5">Maio</option>
+                <option value="6">Junho</option>
+                <option value="7">Julho</option>
+                <option value="8">Agosto</option>
+                <option value="9">Setembro</option>
+                <option value="10">Outubro</option>
+                <option value="11">Novembro</option>
+                <option value="12">Dezembro</option>
+            </select>
+
+            <button class="btn-primary" onclick="exportarPDF()">
+                Exportar PDF
+            </button>
+
+            <div>
+  <label>Data:</label>
+  <input type="date" id="dataPagamento">
+</div>
+
+
+        </div>
+
+        <!-- TABELA PENDENTES -->
+        <div class="pagamento-tabela-card">
+            <h3>🟡 Pagamentos Pendentes</h3>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Motorista</th>
+                        <th>CT-e</th>
+                        <th>Data</th>
+                        <th>Total</th>
+                        <th>Status</th>
+                        <th>Ação</th>
+                    </tr>
+                </thead>
+                <tbody id="listaPendentes"></tbody>
+            </table>
+        </div>
+
+        <!-- ESPAÇO -->
+        <div style="height: 30px;"></div>
+
+        <!-- TABELA PAGOS -->
+        <div class="pagamento-tabela-card">
+            <h3>🟢 Pagamentos Pagos</h3>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Motorista</th>
+                        <th>CT-e</th>
+                        <th>Total</th>
+                        <th>Status</th>
+                        <th>Ação</th>
+                    </tr>
+                </thead>
+                <tbody id="listaPagos"></tbody>
+            </table>
+        </div>
+
+    </main>
+
+</div>
+
+<script src="./js/script.js"></script>
+</body>
+</html>

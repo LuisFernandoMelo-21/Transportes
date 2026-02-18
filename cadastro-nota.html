@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Adicionar Nota</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="dashboard-body">
+
+    <!-- MENU SUPERIOR -->
+    <header class="top-nav">
+        <div class="logo-top">
+           <img src="./img/Img-login.png" class="logo-img">
+        </div>
+
+       <nav>
+
+    <a href="dashboard.html">Dashboard</a>
+
+    <!-- NOTAS -->
+    <a href="notas-galpao.html">Galpão</a>
+    <a href="notas-rota.html">Em Rota</a>
+    <a href="notas-entregues.html">Entregues</a>
+    <a href="cadastro-nota.html" class="active">Cadastrar Nota</a>
+
+    <!-- CADASTROS -->
+    <a href="motoristas.html">Motoristas</a>
+    <a href="pagamentos.html">Pagamentos</a>
+
+</nav>
+
+    </header>
+
+    <main class="page-content">
+
+        <div class="topbar">
+            <h1>Cadastrar Nota</h1>
+            <div class="breadcrumb">Sistema Administrativo</div>
+        </div>
+
+        <div class="form-container">
+            <h2>Nova Nota</h2>
+
+            <form id="formNota">
+
+                <div class="input-group">
+                    <label>Número da Nota</label>
+                    <input type="text" id="numeroNota" required>
+                </div>
+
+                <div class="input-group">
+                    <label>Cliente</label>
+                    <input type="text" id="cliente" required>
+                </div>
+
+                <div class="input-group">
+                    <label>Destino</label>
+                    <input type="text" id="destino" required>
+                </div>
+
+                <button type="submit" class="btn-primary">
+                    Salvar Nota
+                </button>
+
+            </form>
+        </div>
+
+    </main>
+
+<script src="js/script.js"></script>
+</body>
+</html>

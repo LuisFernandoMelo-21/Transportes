@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard - Sistema Transportadora</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="dashboard-body">
+
+<div class="layout">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+  <div class="logo-container">
+    <img src="./img/Img-login.png" class="logo-img">
+</div>
+
+<nav>
+  <a href="dashboard.html" class="active">📊 Dashboard</a>
+
+  <h4 class="menu-title">NOTAS</h4>
+  <a href="notas-galpao.html">📦 No Galpão</a>
+  <a href="notas-rota.html">🚛 Em Rota</a>
+  <a href="notas-entregues.html">✅ Entregues</a>
+  <a href="cadastro-nota.html">➕ Cadastrar Nota</a>
+
+  <h4 class="menu-title">CADASTROS</h4>
+  <a href="motoristas.html">👤 Motoristas</a>
+  <a href="pagamentos.html">💰 Pagamentos</a>
+ 
+  <li id="menuCadastro">
+   <a href="cadastro-usuario.html">Cadastrar Usuário</a>
+</li>
+
+<li id="menuFuncionarios">
+   <a href="funcionarios.html">Funcionários</a>
+</li>
+
+
+ 
+
+  </aside>
+
+  <!-- CONTEÚDO -->
+  <main class="main-content">
+
+   <div class="topbar">
+  <h1>Dashboard</h1>
+
+  <div class="user-area">
+    <span id="nomeUsuario"></span>
+    <button class="btn-sair" onclick="logout()">Sair</button>
+  </div>
+</div>
+
+
+    <section class="cards">
+
+      <div class="card">
+        <div class="card-icon">📦</div>
+        <h3>No Galpão</h3>
+        <p class="numero" id="totalgalpao">0</p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">🚛</div>
+        <h3>Em Rota</h3>
+        <p class="numero" id="totalrota">0</p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">✅</div>
+        <h3>Entregues</h3>
+        <p class="numero" id="totalentregues">0</p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">👤</div>
+        <h3>Motoristas</h3>
+        <p class="numero" id="totalmotoristas">0</p>
+      </div>
+
+</div>
+
+    </section>
+
+  </main>
+
+</div>
+
+</body>
+
+<script src="js/script.js"></script>
+</html>

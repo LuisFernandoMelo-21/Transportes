@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Notas no Galpão</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="dashboard-body">
+
+<!-- MENU SUPERIOR -->
+<header class="top-nav">
+    <div class="logo-top">
+        <img src="./img/Img-login.png" class="logo-img">
+    </div>
+
+     <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="notas-galpao.html">No Galpão</a>
+        <a href="notas-rota.html">Em Rota</a>
+        <a href="notas-entregues.html">Entregues</a>
+        <a href="cadastro-nota.html">Cadastrar Nota</a>
+        <a href="motoristas.html" class="active">Motoristas</a>
+        <a href="pagamentos.html">Pagamentos</a>
+    </nav>
+</header>
+
+<main class="page-content">
+
+    <!-- TOPO PADRÃO -->
+    <div class="topbar">
+        <h1>Notas no Galpão</h1>
+        <div class="breadcrumb">Sistema Administrativo</div>
+    </div>
+
+    <!-- CONTAINER PRINCIPAL -->
+    <div class="galpao-container">
+
+        <div class="galpao-header">
+            <h2>Notas aguardando envio</h2>
+            <input 
+                type="text" 
+                id="buscaNota" 
+                placeholder="🔎 Buscar NF ou Cliente..."
+            >
+        </div>
+
+        <div id="listaGalpao" class="lista-notas"></div>
+
+    </div>
+<!-- MODAL SELECIONAR MOTORISTA -->
+<div id="modalMotorista" class="modal">
+    <div class="modal-content modal-profissional">
+
+        <h3>Enviar para Rota</h3>
+
+        <label>Motorista</label>
+        <select id="selectMotorista"></select>
+
+        <label>Placa do Veículo</label>
+        <select id="selectPlaca"></select>
+
+        <div class="modal-buttons">
+            <button class="btn-confirmar" onclick="confirmarEnvio()">Confirmar</button>
+            <button class="btn-cancelar" onclick="fecharModal()">Cancelar</button>
+        </div>
+
+    </div>
+</div>
+
+
+
+<script src="js/script.js"></script>
+</body>
+</html>

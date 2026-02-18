@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Notas Entregues</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="dashboard-body">
+
+<!-- MENU SUPERIOR -->
+<header class="top-nav">
+    <div class="logo-top">
+        <img src="./img/Img-login.png" class="logo-img">
+    </div>
+
+    <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="notas-galpao.html">No Galpão</a>
+        <a href="notas-rota.html">Em Rota</a>
+        <a href="notas-entregues.html" class="active">Entregues</a>
+        <a href="cadastro-nota.html">Cadastrar Nota</a>
+        <a href="motoristas.html">Motoristas</a>
+        <a href="pagamentos.html">Pagamentos</a>
+    </nav>
+</header>
+
+<main class="page-content">
+
+    <!-- TOPO PADRÃO -->
+    <div class="topbar">
+        <h1>Notas Entregues</h1>
+        <div class="breadcrumb">Sistema Administrativo</div>
+    </div>
+
+    <!-- CONTAINER PRINCIPAL -->
+    <div class="entregues-container">
+
+        <div class="entregues-header">
+            <h2>Notas Finalizadas</h2>
+            <input 
+                type="text" 
+                id="buscaEntregues" 
+                placeholder="🔎 Buscar NF ou Cliente..."
+            >
+        </div>
+
+        <div id="listaEntregues" class="lista-notas"></div>
+
+    </div>
+
+</main>
+
+<script src="js/script.js"></script>
+</body>
+</html>
